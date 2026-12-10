@@ -165,12 +165,22 @@ in {
     defaultDeclarationGui
     // {
       description = "GPU laptop. Tuxedo Stellaris 15 (with NVIDIA GeForce RTX 3080 GPU) running NixOS";
-      consoleSet = "minimal";
+      consoleSet = "core";
       guiSet = "minimal";
       nvidia = true;
       jack = false;
       wayland = true;
       sops = true;
+      browsers = ["firefox"];
+      editors = ["neovim"];
+      terminalEmulators = ["wezterm"];
+      docker = true;
+      desktopShell = {
+        launcher = "fuzzel";
+        logoutManager = "wlogout";
+        notificationDaemon = "mako";
+        widgetTools = ["quickshell"];
+      };
     };
   delilah =
     defaultDeclarationTty

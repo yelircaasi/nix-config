@@ -61,11 +61,10 @@
 
     # TODO::prio1
     neovim-flake = {
-      url = github:yelircaasi/neovim-flake/306dd0fea69f6ab7c633fadfd15307bf94793e4d; # updated 2026-10-27
+      url = github:yelircaasi/neovim-flake/5bb2ee8f16481f6cd19f4ec5d999ee876f3c88f9; # updated 2026-12-10
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.neovim-nightly-overlay.follows = "neovim-nightly-overlay";
       inputs.blink-lib.follows = "blink-lib";
-      # inputs.flake-utils.follows = "flake-utils";
     };
 
     blink-lib = {

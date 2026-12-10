@@ -137,17 +137,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1793133365,
-        "narHash": "sha256-SbP3U+2L2wjG5mpj6JgcFFW/vAHS3rVzvDgQIC3Y0sg=",
+        "lastModified": 1796911622,
+        "narHash": "sha256-N2qjCz9XD9ilYnVWzxDB3eFxUoLQhtcIkDsb5JN8vEQ=",
         "owner": "yelircaasi",
         "repo": "neovim-flake",
-        "rev": "306dd0fea69f6ab7c633fadfd15307bf94793e4d",
+        "rev": "5bb2ee8f16481f6cd19f4ec5d999ee876f3c88f9",
         "type": "github"
       },
       "original": {
         "owner": "yelircaasi",
         "repo": "neovim-flake",
-        "rev": "306dd0fea69f6ab7c633fadfd15307bf94793e4d",
+        "rev": "5bb2ee8f16481f6cd19f4ec5d999ee876f3c88f9",
         "type": "github"
       }
     },

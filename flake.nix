@@ -60,13 +60,13 @@
     };
 
     # TODO::prio1
-    #neovim-flake = {
-    #  url = github:yelircaasi/neovim-flake/306dd0fea69f6ab7c633fadfd15307bf94793e4d; # updated 2026-10-27
-    #  inputs.nixpkgs.follows = "nixpkgs";
-    #  inputs.neovim-nightly-overlay.follows = "neovim-nightly-overlay";
-    #  inputs.blink-lib.follows = "blink-lib";
-      # inputs.flake-utils.follows = "flake-utils";
-    #};
+    neovim-flake = {
+      url = github:yelircaasi/neovim-flake/306dd0fea69f6ab7c633fadfd15307bf94793e4d; # updated 2026-10-27
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.neovim-nightly-overlay.follows = "neovim-nightly-overlay";
+      inputs.blink-lib.follows = "blink-lib";
+      inputs.flake-utils.follows = "flake-utils";
+    };
 
     blink-lib = {
       url = "github:saghen/blink.lib/fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa"; # updated 09-2026

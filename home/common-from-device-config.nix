@@ -78,7 +78,7 @@ in {
     (asListFrom deviceConfig.readers (name: ./applications/gui/reader/${name}))
     (asListFrom deviceConfig.editors (name: ./applications/gui/editor-and-ide/${name}))
 
-    (asListIf (builtins.elem "neovim" deviceConfig.editors) ./applications/console/neovim)
+    #(asListIf (builtins.elem "neovim" deviceConfig.editors) ./applications/console/neovim)
   ];
 
   nixpkgs = {

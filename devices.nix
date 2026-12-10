@@ -171,6 +171,8 @@ in {
       jack = false;
       wayland = true;
       sops = true;
+      browsers = ["firefox"];
+      editors = [];
     };
   delilah =
     defaultDeclarationTty

@@ -65,7 +65,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.neovim-nightly-overlay.follows = "neovim-nightly-overlay";
       inputs.blink-lib.follows = "blink-lib";
-      inputs.flake-utils.follows = "flake-utils";
     };
 
     blink-lib = {

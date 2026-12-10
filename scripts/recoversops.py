@@ -54,7 +54,7 @@ def write_secrets() -> None:
 # public key: age15{secret_substance[:57]}
 AGE-SECRET-KEY-15{secret_substance[57:].upper()}
 """
-    (Path.home() / ".config/sops/age/keys.txt").write_text(secret, "w")
+    (Path.home() / ".config/sops/age/keys.txt").write_text(secret, encoding="utf-8")
 
 
 if __name__ == "__main__":

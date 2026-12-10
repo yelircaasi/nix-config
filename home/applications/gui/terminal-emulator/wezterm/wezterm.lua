@@ -23,7 +23,7 @@ config.enable_wayland = true
 if os.getenv("OSTYPE") == "linux-gnu" then
 	config.default_prog = { "bash" }
 else
-	config.default_prog = { "zsh" }
+	config.default_prog = { "/usr/local/bin/bash" }
 end
 
 -- This is where you actually apply your config choices

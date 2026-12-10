@@ -16,6 +16,7 @@ in {
 
   imports = builtins.concatLists [
     [
+      ./applications/console/ai
       ./applications/console/configuration
       ./applications/console/administration-monitoring
       /*

@@ -98,7 +98,7 @@
       initrd = {
         availableKernelModules = ["nvme" "xhci_pci" "usbhid" "usb_storage" "sd_mod"];
         kernelModules = [];
-        luks.devices."luks-a888eb87-1f03-44ca-a7d6-cd36ba622167".device = "/dev/disk/by-uuid/a888eb87-1f03-44ca-a7d6-cd36ba622167";
+        # luks.devices."luks-a888eb87-1f03-44ca-a7d6-cd36ba622167".device = "/dev/disk/by-uuid/a888eb87-1f03-44ca-a7d6-cd36ba622167";
       };
       kernelModules = ["kvm-amd"];
       extraModulePackages = [];
@@ -106,15 +106,21 @@
 
     fileSystems = {
       "/" = {
-        device = "/dev/disk/by-uuid/a69d3e47-b69b-454f-871f-829855c80920";
+        device = "/dev/disk/by-uuid/da1b3c47-8d53-4999-ab91-9b19a84e2918";
         fsType = "ext4";
       };
       "/boot" = {
-        device = "/dev/disk/by-uuid/391B-5272";
+        device = "/dev/disk/by-uuid/B56E-C3AF";
         fsType = "vfat";
         options = ["fmask=0077" "dmask=0077"];
       };
     };
+
+    swapDevices = [
+      {device = "/dev/disk/by-uuid/1a66f76f-94c3-4805-8933-9b6ddb71d12a";}
+    ];
+
+    hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
   };
 
   olivia = {

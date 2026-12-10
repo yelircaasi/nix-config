@@ -8,7 +8,7 @@
   ...
 }: let
   nvim-flake-path =
-    if (builtins.elem deviceConfig.editors "neovim")
+    if (builtins.elem "neovim" deviceConfig.editors)
     then "${inputs.neovim-flake.packages.${pkgs.stdenv.hostPlatform.system}.default}"
     else "";
   environmentVariableGroups = {
